@@ -1,0 +1,87 @@
+{
+  "navbar": {
+    "brandName": "Helpful Dialysis Centre",
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about-us" },
+      { "label": "Dialysis Sewa", "href": "/dialysis-sewa" },
+      { "label": "Media Corner", "href": "/media-corner" },
+      { "label": "Blog", "href": "/blog" },
+      { "label": "Contact Us", "href": "/contact-us" }
+    ],
+    "ctaLabel": "Donate Now",
+    "ctaHref": "/donate-now"
+  },
+  "footer": {
+    "brandName": "Helpful Dialysis Centre",
+    "description": "Providing free, life-saving dialysis sessions to those in need. Join our mission to bring hope to kidney patients.",
+    "phone": "+91 98765 43210",
+    "email": "info@helpfuldialysiscentre.com",
+    "address": "123 Help Avenue, Healthcare City, State, 123456",
+    "facebook": "https://www.facebook.com/helpfuldialysiscentre",
+    "instagram": "https://www.instagram.com/helpfulngowelfaresociety",
+    "copyright": "Helpful Dialysis Centre. All rights reserved."
+  },
+  "home": {
+    "heroHeading": "Work and serve for the upliftment and harmony of society.",
+    "heroSubtext": "Bhagavad Gita (Adhyaya 3, Shloka 20) — लोकसंग्रहमेवापि संपश्यन्कर्तुमर्हसि ।\n\nJoin Helpful Dialysis Centre in providing life-saving free dialysis to the underprivileged.",
+    "heroImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+    "heroCta1Label": "Donate Now",
+    "heroCta1Href": "/donate-now",
+    "heroCta2Label": "Learn More",
+    "heroCta2Href": "/about-us",
+    "servicesHeading": "Our Mission & Impact",
+    "servicesSubtext": "Guided by the values of kindness and selfless service, we work for the welfare of all.",
+    "services": [
+      {
+        "title": "Free Dialysis Sessions",
+        "desc": "We provide completely free dialysis for patients who cannot afford the high costs of regular treatment, ensuring they receive the care they need to survive."
+      },
+      {
+        "title": "Medical Relief Camps",
+        "desc": "Each effort reflects our belief that healthcare is a right, not a privilege — a step toward a healthier, stronger society."
+      },
+      {
+        "title": "Community Support",
+        "desc": "Every child deserves the chance to dream, learn, and grow. Through our collective efforts, we bring hope, education, and care to those who need it most."
+      }
+    ],
+    "ctaHeading": "Together, We Create Brighter Futures",
+    "ctaText": "Your contribution can save a life today. Support our mission to provide free dialysis and medical care to those in desperate need.",
+    "ctaBtnLabel": "Make a Donation",
+    "ctaBtnHref": "/donate-now"
+  },
+  "about": {
+    "heading": "About Us",
+    "para1": "Helpful Dialysis Centre was founded with a singular, vital mission: to provide free, life-saving dialysis sessions to patients who cannot afford the high costs of regular treatment.",
+    "para2": "Guided by the values of kindness and selfless service, our organization works tirelessly to ensure that healthcare is a right, not a privilege. We organize medical relief camps, raise funds for patients in need, and build community support structures that turn compassion into meaningful change.",
+    "visionHeading": "Our Vision",
+    "visionText": "To create a world where no one has to lose their life simply because they cannot afford medical treatment."
+  },
+  "dialysisSewa": {
+    "heading": "Dialysis Sewa",
+    "intro": "Our core mission revolves around providing high-quality, completely free dialysis to underprivileged kidney failure patients.",
+    "services": [
+      { "label": "Free Dialysis", "desc": "Covering the full cost of regular dialysis sessions for patients in need." },
+      { "label": "Medical Counseling", "desc": "Expert guidance on diet, lifestyle, and coping with chronic kidney disease." },
+      { "label": "Medicine Distribution", "desc": "Subsidized or free essential medicines related to kidney health." }
+    ],
+    "helpHeading": "How You Can Help",
+    "helpText": "Each dialysis session costs money. Your generous donations ensure that patients do not have to skip a session due to financial constraints."
+  },
+  "donate": {
+    "heading": "Make a Difference Today",
+    "subtext": "Your donation brings hope and life to someone who needs it most. Every contribution matters.",
+    "bankName": "State Bank of India",
+    "accountName": "Helpful Dialysis Centre",
+    "accountNumber": "XXXX XXXX XXXX 1234",
+    "ifscCode": "SBIN000XXXX",
+    "upiId": "helpfuldialysis@upi"
+  },
+  "contact": {
+    "heading": "Contact Us",
+    "address": "123 Help Avenue, Healthcare City, State, 123456",
+    "phone": "+91 98765 43210",
+    "email": "info@helpfuldialysiscentre.com"
+  }
+}

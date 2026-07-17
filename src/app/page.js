@@ -1,22 +1,26 @@
-import Image from 'next/image';
 import Link from 'next/link';
+import fs from 'fs';
+import path from 'path';
 import styles from './page.module.css';
 
+function getContent() {
+  const filePath = path.join(process.cwd(), 'content.json');
+  return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+}
+
 export default function Home() {
+  const { home } = getContent();
+
   return (
     <>
-      <section className={styles.hero}>
+      <section className={styles.hero} style={{ backgroundImage: `url('${home.heroImage}')` }}>
         <div className={styles.heroOverlay}></div>
         <div className={`container ${styles.heroContent} animate-fade-in`}>
-          <h1>Work and serve for the upliftment and harmony of society.</h1>
-          <p>
-            Bhagavad Gita (Adhyaya 3, Shloka 20) — <em>लोकसंग्रहमेवापि संपश्यन्कर्तुमर्हसि ।</em>
-            <br/><br/>
-            Join Helpful Dialysis Centre in providing life-saving free dialysis to the underprivileged.
-          </p>
+          <h1>{home.heroHeading}</h1>
+          <p style={{ whiteSpace: 'pre-line' }}>{home.heroSubtext}</p>
           <div className={styles.heroActions}>
-            <Link href="/donate-now" className="btn btn-accent">Donate Now</Link>
-            <Link href="/about-us" className="btn btn-primary">Learn More</Link>
+            <Link href={home.heroCta1Href} className="btn btn-accent">{home.heroCta1Label}</Link>
+            <Link href={home.heroCta2Href} className="btn btn-primary">{home.heroCta2Label}</Link>
           </div>
         </div>
       </section>
@@ -24,34 +28,27 @@ export default function Home() {
       <section className={styles.services}>
         <div className="container">
           <div className={styles.sectionHeader}>
-            <h2>Our Mission & Impact</h2>
-            <p>Guided by the values of kindness and selfless service, we work for the welfare of all.</p>
+            <h2>{home.servicesHeading}</h2>
+            <p>{home.servicesSubtext}</p>
           </div>
-          
           <div className={styles.servicesGrid}>
-            <div className="card">
-              <h3>Free Dialysis Sessions</h3>
-              <p>We provide completely free dialysis for patients who cannot afford the high costs of regular treatment, ensuring they receive the care they need to survive.</p>
-            </div>
-            <div className="card">
-              <h3>Medical Relief Camps</h3>
-              <p>Each effort reflects our belief that healthcare is a right, not a privilege — a step toward a healthier, stronger society.</p>
-            </div>
-            <div className="card">
-              <h3>Community Support</h3>
-              <p>Every child deserves the chance to dream, learn, and grow. Through our collective efforts, we bring hope, education, and care to those who need it most.</p>
-            </div>
+            {home.services.map((svc, i) => (
+              <div className="card" key={i}>
+                <h3>{svc.title}</h3>
+                <p>{svc.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
       <section className={styles.cta}>
         <div className="container text-center">
-          <h2>Together, We Create Brighter Futures</h2>
-          <p>Your contribution can save a life today. Support our mission to provide free dialysis and medical care to those in desperate need.</p>
+          <h2>{home.ctaHeading}</h2>
+          <p>{home.ctaText}</p>
           <div style={{ marginTop: '2rem' }}>
-            <Link href="/donate-now" className="btn btn-accent" style={{ transform: 'scale(1.1)' }}>
-              Make a Donation
+            <Link href={home.ctaBtnHref} className="btn btn-accent" style={{ transform: 'scale(1.1)' }}>
+              {home.ctaBtnLabel}
             </Link>
           </div>
         </div>

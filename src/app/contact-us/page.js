@@ -1,11 +1,20 @@
+import fs from 'fs';
+import path from 'path';
 import styles from './contact.module.css';
 
+function getContent() {
+  const filePath = path.join(process.cwd(), 'content.json');
+  return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+}
+
 export default function ContactUs() {
+  const { contact } = getContent();
+
   return (
     <div className="container" style={{ padding: '4rem 1.5rem', minHeight: '60vh' }}>
       <div style={{ maxWidth: '1000px', margin: '0 auto' }}>
-        <h1 style={{ color: 'var(--primary-dark)', fontSize: '3rem', marginBottom: '2rem', textAlign: 'center' }}>Contact Us</h1>
-        
+        <h1 style={{ color: 'var(--primary-dark)', fontSize: '3rem', marginBottom: '2rem', textAlign: 'center' }}>{contact.heading}</h1>
+
         <div className={styles.contactGrid}>
           <div className="card">
             <h2 style={{ marginBottom: '1.5rem', color: 'var(--primary-color)' }}>Get In Touch</h2>
@@ -31,15 +40,15 @@ export default function ContactUs() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
               <div>
                 <h4 style={{ color: 'var(--accent-color)' }}>Address</h4>
-                <p>123 Help Avenue, Healthcare City, State, 123456</p>
+                <p>{contact.address}</p>
               </div>
               <div>
                 <h4 style={{ color: 'var(--accent-color)' }}>Phone</h4>
-                <p>+91 98765 43210</p>
+                <p><a href={`tel:${contact.phone}`} style={{ color: 'white' }}>{contact.phone}</a></p>
               </div>
               <div>
                 <h4 style={{ color: 'var(--accent-color)' }}>Email</h4>
-                <p>info@helpfuldialysiscentre.com</p>
+                <p><a href={`mailto:${contact.email}`} style={{ color: 'white' }}>{contact.email}</a></p>
               </div>
             </div>
           </div>
